@@ -1,17 +1,4 @@
 {
   "version": 1,
-  "reminders": [
-    {
-      "id": "r_mxj2wzgz_3kbaig",
-      "createdAt": "2026-12-11T14:26:22.739Z",
-      "lastFiredAt": null,
-      "sessionId": "Cb58a97845deb4c1c74ddf6b6b5d9a5e2",
-      "userId": "Ucd29894b933987a0b5199fa6c467067b",
-      "text": "ぽよまつり開始",
-      "kind": "once",
-      "nextFireAt": "2026-12-11T14:28:13.927Z",
-      "rrule": null,
-      "summary": "12/11 23:28（2分後）に「ぽよまつり開始」"
-    }
-  ]
+  "reminders": []
 }
