@@ -4,12 +4,12 @@
     {
       "id": "r_mxj3abtg_x19815",
       "createdAt": "2026-12-11T14:36:45.268Z",
-      "lastFiredAt": null,
+      "lastFiredAt": "2026-12-11T14:38:19.849Z",
       "sessionId": "Cb58a97845deb4c1c74ddf6b6b5d9a5e2",
       "userId": "Uc549ae084f48feb70f09d2e21eb4bfdf",
       "text": "ぺぜみが踊るよ！ぴみーーー",
       "kind": "recurring",
-      "nextFireAt": "2026-12-11T14:37:40.000Z",
+      "nextFireAt": "2026-12-11T14:38:40.000Z",
       "rrule": "DTSTART:20261211T233640Z\nRRULE:FREQ=SECONDLY;INTERVAL=60",
       "summary": "1分ごとに「ぺぜみが踊るよ！ぴみーーー」"
     }
