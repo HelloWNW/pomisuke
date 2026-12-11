@@ -12,18 +12,6 @@
       "nextFireAt": "2026-12-31T00:00:00.000Z",
       "rrule": "DTSTART:20261211T090000Z\nRRULE:FREQ=MONTHLY;INTERVAL=1;BYMONTHDAY=-1",
       "summary": "毎月 09:00 に「駐車場、Wifi、その他もろもろを払うポペ」"
-    },
-    {
-      "id": "r_mxj4h82w_8o87a8",
-      "createdAt": "2026-12-11T15:10:06.632Z",
-      "lastFiredAt": null,
-      "sessionId": "Ucd29894b933987a0b5199fa6c467067b",
-      "userId": "Ucd29894b933987a0b5199fa6c467067b",
-      "text": "ポについて考える会",
-      "kind": "once",
-      "nextFireAt": "2026-12-11T15:10:22.458Z",
-      "rrule": null,
-      "summary": "12/12 00:10（20秒後）に「ポについて考える会」"
     }
   ]
 }
