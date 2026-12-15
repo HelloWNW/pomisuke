@@ -12,18 +12,6 @@
       "nextFireAt": "2026-12-31T00:00:00.000Z",
       "rrule": "DTSTART:20261211T090000Z\nRRULE:FREQ=MONTHLY;INTERVAL=1;BYMONTHDAY=-1",
       "summary": "毎月 09:00 に「駐車場、Wifi、その他もろもろを払うポペ」"
-    },
-    {
-      "id": "r_mxn0pylg_bjen6b",
-      "createdAt": "2026-12-14T08:36:00.484Z",
-      "lastFiredAt": null,
-      "sessionId": "Cb58a97845deb4c1c74ddf6b6b5d9a5e2",
-      "userId": "Ucd29894b933987a0b5199fa6c467067b",
-      "text": "ポミマンが終業後コンテ使う",
-      "kind": "once",
-      "nextFireAt": "2026-12-15T06:00:00.000Z",
-      "rrule": null,
-      "summary": "12/15 15:00 に「ポミマンが終業後コンテ使う」"
     }
   ]
 }
