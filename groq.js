@@ -488,7 +488,7 @@ async function chatWithPomisuke(messages, model, opts = {}) {
   }
 
   const { reply: strippedReply } = extractNewFacts(withoutThink); // strips any stray legacy markers, defensively
-  const reply = strippedReply || 'ぽみ…うまく話せなかったぷよ…';
+  const reply = strippedReply || 'ぽみ、ぺ頭だから考えるのやめたぽみ…';
 
   let newFacts = Promise.resolve({ vocab: [], facts: [] });
   if (config.promptMode === 'vault') {
